@@ -1,4 +1,5 @@
-<!-- fixed nesting for all pages using format document -->
+<!-- No validation errors
+ All images resized and compressed -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -23,7 +24,8 @@
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Aboreto&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
     </style>
-    <!-- florist schema for json data -->
+
+<!-- florist schema for json data -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +43,7 @@
 
 </head>
 
+<!-- srat of body -->
 <body>
     <!-- skip link -->
     <a href="#indexmain" class="visually-hidden">Skip to main content</a>
@@ -57,19 +60,20 @@
             </ul>
         </nav>
     </header>
+    <!-- hero image -->
     <section class="hero">
-            <picture class="heroimage">
-                <source media="(min-width:767px)" srcset="images/hero-desktop.jpeg">
-                <source media="(min-width:365px)" srcset="images/hero-mobile.jpeg">
-                <img src="images/hero-desktop.jpeg"
-                    alt="a mix of dark purple flowers, long orange stamens, little white flowers, and dark round leaves">
-            </picture>
-            <div class="herotext">
-                <h2>Flowers for Fall</h2>
-                <p>A little magic in every bloom</p>
-                <p><a class="cta" href="featured.html">Shop Now</a></p>
-            </div>
-        </section>
+        <picture class="heroimage">
+            <source media="(min-width:767px)" srcset="images/hero-desktop.jpeg">
+            <source media="(min-width:365px)" srcset="images/hero-mobile.jpeg">
+            <img src="images/hero-desktop.jpeg"
+                alt="a mix of dark purple flowers, long orange stamens, little white flowers, and dark round leaves">
+        </picture>
+        <div class="herotext">
+            <h2>Flowers for Fall</h2>
+            <p>A little magic in every bloom</p>
+            <p><a class="cta" href="featured.html">Shop Now</a></p>
+        </div>
+    </section>
     <main id="indexmain">
         <!-- small section of text welcoming users to website -->
         <section class="aside">
@@ -107,9 +111,11 @@
                 </div>
             </div>
         </section>
-        <!-- collection of cards from hte horoscope section -->
+        <!-- collection of cards from the horoscope section -->
         <section class="horoscope">
-            <h2 class="productype">Horoscope Collection</h2>
+            <a href="horoscope.html">
+                <h2 class="productype">Horoscope Collection</h2>
+            </a>
             <div class="carousel">
                 <div class="card">
                     <img src="images/flowers-lightpink.jpg"
