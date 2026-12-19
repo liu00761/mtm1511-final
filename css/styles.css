@@ -18,24 +18,6 @@
     --mini-padding: 0.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-    --primary-color: #f6f3ea;
-    --light-color:  #f6f3ea;
-    --secondary-color: #7b8fb8;
-    --accent-color: #d4af37;
-    --tertiary-color: #4c326e;
-    --background-color: #1e2a44;
-    --small-padding: 1rem;
-    --line-height: 1.2rem;
-    --mini-padding: 0.5rem;
-    --small-padding-2: 1.5rem;
-    --medium-margin: 2rem;
-    --large-margin: 3rem;
-    --linktext-color: #f6f3ea;
-    }
-}
-
  html {
     max-width: 100%;
  }
@@ -109,16 +91,6 @@ h2 {
     z-index: 1;
 }
 
-/* :focus-visible {
-    color: var(--primary-color);
-    border-radius: 3px;
-} */
-
-/* this actually makes the buttons less visible, the default focus styles seem to work just fine/better, especially for the gold cta button on the hero image. The default style for it creates a white outline withe a black outline on the inside, which contrasts well with the purple background and the gold button at the same time. Changing it makes the whole focus look become one colour, which makes the outline less visible.  */
-
-/* button:focus-visible, .cta:focus-visible {
-    outline: 3px;       
-} */
 
 header {
     background-color: var(--primary-color);
